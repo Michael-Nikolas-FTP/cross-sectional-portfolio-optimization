@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large local data (the 2GB source DB is never committed)
+*.db
+*.sqlite
+
+# Working/scratch artifacts
+_exec_nb.py
